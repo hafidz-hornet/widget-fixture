@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Spoiler Free Football</string>
+    <string name="app_title">Spoiler-Free Team Widget</string>
+    <string name="select_team">Select a team</string>
+    <string name="top_teams_title">Top 10 Popular Teams</string>
+    <string name="save_team">Save Team</string>
+    <string name="team_saved">Team saved</string>
+    <string name="choose_team_prompt">Choose a team first</string>
+    <string name="api_key_title">football-data.org API Key</string>
+    <string name="api_key_hint">Enter your API key</string>
+    <string name="save_api_key">Save API Key</string>
+    <string name="api_key_saved">API key saved</string>
+    <string name="api_key_required">Set API key to fetch fixtures</string>
+    <string name="api_key_empty_prompt">API key cannot be empty</string>
+    <string name="throttled_refresh_wait">Waiting %1$d sec before refresh...</string>
+
+    <string name="widget_default_text">Select a team</string>
+    <string name="widget_description">Spoiler-free football status widget</string>
+    <string name="beta_disclaimer">⚠️ Beta Demo Mode: This is a prototype application. Features and data may change without notice.</string>
+</resources>
